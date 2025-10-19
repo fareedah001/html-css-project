@@ -1,0 +1,180 @@
+.body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;    background-color: #f4f4f4;
+    color: #555555;
+    font-size: 16px;
+    line-height: 1.6em;
+    margin: 0;
+    
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* padding: 20px 10%; */
+   
+    background: #fff;
+    border-bottom: 1px solid #eee;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+header ul {
+    
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+header ul li a {
+    text-decoration: none;
+    color: #333333;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+header ul li a:hover {
+    color: teal;
+}
+
+#navbar {
+    
+    color: #ffffff;
+    
+}
+
+#navbar ul {
+    padding: 0;
+    list-style: none;
+}
+
+#navbar li {
+    display: inline;
+}
+
+#navbar li a {
+    /* color: #ffffff; */
+    display: inline;
+    text-decoration: none;
+    padding-right: 18px;
+    padding-right: 15px;
+}
+
+#navbar a {
+    /* color: white; */
+    text-decoration: none;
+    font-size: 18px;
+    padding: 15px;
+}
+.container {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+}
+
+.first-writeup {
+    /* border: 1px solid black; */
+    height: 30%;
+    width: 50%;
+    
+}
+.my-form {
+    padding: 20px;
+}
+
+.my-form.form-group {
+    padding-bottom: 15px;
+}
+
+.my-form label {
+    display: block;
+}
+
+.my-form input[type="text"],
+.my-form textarea {
+    padding: 8px;
+    width: 95%;
+}
+form h2 {
+    margin-bottom: 15px;
+}
+#main-header {
+    background-color: coral;
+    color: #ffffff;
+
+}
+#about-me{
+    
+}
+#sideimage {
+    float: right;
+    width: 30%;
+border-radius: 50%;
+    /* background-color: #333333; */
+    color: #ffffff;
+    padding: 10px;
+    box-sizing: border-box;
+}
+.project{
+    float: left;
+    width: 33.3%;
+    height: 25%;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: #f4f4f4;
+}
+.button {
+    background-color: teal;
+    color: #ffffff;
+    padding: 10px 15px;
+border-radius: 8%;
+border: none;
+    margin-top: 15px;
+}
+
+.button:hover {
+    background-color: #ffffff;
+    /* color: #333333; */
+}
+.project-btn {
+    background-color: teal;
+    color: #ffffff;
+    padding: 10px 15px;
+    border-radius: 8%;
+    border: none;
+    margin-top: 15px;
+}
+
+.first-writeups {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* padding: 60px 10%; */
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.first-writeup {
+    flex: 1;
+    min-width: 280px;
+}
+
+.first-writeup h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.first-writeup p {
+    max-width: 500px;
+    margin-bottom: 20px;
+}
+
+.first-writeup-image img  {
+    width: 500%;
+    /* height: 150px; */
+    border-radius: 50%;
+    margin-bottom: 90px;
+}
